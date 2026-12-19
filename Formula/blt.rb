@@ -1,28 +1,28 @@
 class Blt < Formula
   desc "File-based issue tracker and project memory for people and coding agents"
   homepage "https://github.com/EntropyLogix/Billet"
-  version "1.5.2"
+  version "1.5.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.2/blt-1.5.2-aarch64-apple-darwin.tar.gz"
-      sha256 "4c6f309923586c4bd2a186c902435ace0752767b1d4dc99812fb0304b8109fcc"
+      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.3/blt-1.5.3-aarch64-apple-darwin.tar.gz"
+      sha256 "a124cf44c0a078e898e41b770d55dd22af891ef6a95fec6316400dc2a9dccf9d"
     end
     on_intel do
-      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.2/blt-1.5.2-x86_64-apple-darwin.tar.gz"
-      sha256 "33fe4dc888dc661c059d68434edaf3fdbfafb7ef73ed1d79b0157fb1ebe08cec"
+      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.3/blt-1.5.3-x86_64-apple-darwin.tar.gz"
+      sha256 "dc2cb6f50b3917d958ecb2510af8cc7113b3671afc724977b4637dac1ec92cd1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.2/blt-1.5.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a87275f66aa62ffde829b4b572e9fcac4f87d2944ec97171fb5408ec4c335cbb"
+      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.3/blt-1.5.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "988276a5a570b0a501e3ab81f192dad77f7fa40c7057d00c28c28d7f6b97c829"
     end
     on_intel do
-      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.2/blt-1.5.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "988d42ecf4185452bcfe35a63a362a3f442546d3ff710b9fe51080c7aaaa0bf1"
+      url "https://github.com/EntropyLogix/Billet/releases/download/v1.5.3/blt-1.5.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bc7bbe6fc427d51f99ee9871f20574fa3d644d2f4cdbb847369c20b342bcf9fc"
     end
   end
 
